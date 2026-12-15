@@ -139,7 +139,9 @@ span {
 }
 
 .home-img img:hover {
-  box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color),
+  box-shadow:
+    0 0 25px var(--main-color),
+    0 0 50px var(--main-color),
     0 0 100px var(--main-color);
 }
 
@@ -235,7 +237,9 @@ span {
   height: 100%;
   border-left: 2px solid var(--bg-color);
   right: -1rem;
-  animation: cursor 15s infinite, typing 20s steps(14) infinite;
+  animation:
+    cursor 15s infinite,
+    typing 20s steps(14) infinite;
 }
 @keyframes cursor {
   to {
@@ -249,7 +253,7 @@ span {
   }
   21%,
   40% {
-    content: "Junior UX Designer ";
+    content: "Salesforce Developer ";
   }
   41%,
   60% {
@@ -313,13 +317,14 @@ span {
   margin-top: 10rem;
   margin-left: 25rem;
   margin-right: 25rem;
-  margin-bottom: 15rem;
+  margin-bottom: 25rem;
   gap: 4.5rem;
 }
 .Job-box {
   border: 4px solid var(--main-color);
   border-radius: 30%;
   background-color: var(--second-bg-color);
+  margin-bottom: 10rem;
 }
 
 .Job-box h3 {
@@ -330,9 +335,13 @@ span {
 }
 .Job-box:hover h3 {
   transform: scale(1.1);
-  box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color),
+  box-shadow:
+    0 0 25px var(--main-color),
+    0 0 50px var(--main-color),
     0 0 100px var(--main-color);
-  background-color: white;
+  background-color: rgb(255, 255, 255);
+  margin-left: 10%;
+  margin-right: 10%;
 }
 
 .Job-box h4 {
@@ -560,7 +569,9 @@ font-weight: 500;
   color: black;
   border: 5px solid var(--main-color);
   transform: scale(1.03);
-  box-shadow: 0 0 25px var(--main-color), 0 0 50px var(--main-color);
+  box-shadow:
+    0 0 25px var(--main-color),
+    0 0 50px var(--main-color);
 }
 
 .service-box .service-info {
